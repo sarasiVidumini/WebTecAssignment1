@@ -1,0 +1,202 @@
+
+h1 {
+    color: red;
+}
+
+p{
+    color: blue;
+    font-size: 18px;
+}
+
+div{
+    background: lightgray;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    color: green;
+}
+
+.highlight{
+    background: yellow;
+}
+
+.note{
+    font-style: italic;
+}
+
+.error{
+    color: red;
+}
+
+.box{
+    border: 2px solid blue;
+}
+
+.title{
+    font-size: 24px;
+}
+
+#main1{
+    border: 2px solid blue;
+}
+
+#header{
+    text-align: center;
+}
+
+#footer{
+    background-color: gray;
+}
+
+#intro{
+    font-weight: bold;
+}
+
+#content1{
+    padding: 20px;
+}
+
+h2 , h3 , h4 {
+    color: navy;
+}
+
+.box , .card , #main-container{
+    margin: 10px;
+}
+
+p , h1 , h2 , h3 , h3 ,h4{
+
+    background-color: lightblue;
+}
+
+span{
+    font-size: 18px;
+}
+
+li {
+    font-size: 18px;
+}
+
+.warning , .error , .info{
+    border: 1px solid red;
+}
+
+p span{
+    color: purple;
+}
+
+li a.menu{
+    color: green;
+}
+
+#content2 b{
+    font-weight: bold;
+}
+
+div a{
+    text-decoration: none;
+}
+
+.note em{
+    font-style: italic;
+}
+
+ul li{
+    color: brown;
+}
+
+#main2 p{
+    padding: 15px;
+}
+
+.section h3{
+    color: darkblue;
+}
+
+.container > div{
+    margin: 10px;
+}
+
+h1 +p {
+    color: orange;
+}
+
+div + div{
+    background-color: beige;
+}
+
+input+label{
+    font-weight: bold;
+}
+
+h1 + h2 {
+    color: darkgreen;
+}
+
+img + span{
+    font-weight: bold;
+}
+
+h2 ~ p {
+    color:  steelblue;
+}
+
+form ~ .alert{
+    background-color: pink;
+}
+
+label ~ input{
+    border: 1px dashed black;
+}
+
+li:not(:first-child){
+    font-style: italic;
+}
+
+h3 ~ h4 {
+    color: olive;
+}
+
+input[type="text"]{
+    border: 2px solid blue;
+}
+
+a[target="_blank"] {
+    color: teal;
+}
+
+[disabled]{
+    background-color: lightgray;
+}
+
+[title]{
+    border-bottom: 1px dotted black;
+}
+
+input[placeholder]{
+    border: 1px solid green;
+}
+
+li:first-child{
+    font-weight: bold;
+}
+
+section p:last-of-type {
+    color: crimson;
+}
+
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+input:hover{
+    background-color: lightyellow;
+}
+
+a:visited{
+    color: purple;
+}
